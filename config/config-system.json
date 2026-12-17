@@ -1,0 +1,26 @@
+{
+    "system": {
+        "instanceid": "***REMOVED SENSITIVE VALUE***",
+        "passwordsalt": "***REMOVED SENSITIVE VALUE***",
+        "secret": "***REMOVED SENSITIVE VALUE***",
+        "trusted_domains": [
+            "nextcloud-raquel.local",
+            "192.168.56.107"
+        ],
+        "datadirectory": "***REMOVED SENSITIVE VALUE***",
+        "dbtype": "mysql",
+        "version": "35.0.4.3",
+        "overwrite.cli.url": "https:\/\/nextcloud-raquel.local",
+        "dbname": "***REMOVED SENSITIVE VALUE***",
+        "dbhost": "***REMOVED SENSITIVE VALUE***",
+        "dbtableprefix": "oc_",
+        "mysql.utf8mb4": true,
+        "dbuser": "***REMOVED SENSITIVE VALUE***",
+        "dbpassword": "***REMOVED SENSITIVE VALUE***",
+        "installed": true,
+        "default_phone_region": "ES",
+        "maintenance_window_start": 1,
+        "memcache.local": "\\OC\\Memcache\\APCu",
+        "maintenance": false
+    }
+}
